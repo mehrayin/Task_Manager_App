@@ -1,0 +1,23 @@
+name: team_task_manager_simple
+description: مدیریت وظایف تیمی آفلاین با نقش مدیر و کارمند
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
